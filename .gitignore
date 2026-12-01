@@ -1,0 +1,8 @@
+# Arquivos temporários e de bloqueio do SolidWorks
+~$*
+*.swp
+*.bak
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
