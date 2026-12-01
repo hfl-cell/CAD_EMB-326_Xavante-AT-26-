@@ -7,7 +7,12 @@ Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, 
 ## ⚙️ **Specifications:**
 
   * **Cad Software:** SolidWorks 2023
+  * **Scale:** 1:1 (actual size)
   * **Units:** millimeters [mm]
+  * **Dimensions:**
+     * Total length: ~10660 mm
+     * Wingspan: ~10160 mm
+     * Total height: ~3100 mm
   * **Components:**
      * fuselage
      * jet engine
