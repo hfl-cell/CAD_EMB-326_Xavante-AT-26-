@@ -32,7 +32,7 @@ Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, 
     * 📁 **[Download for eDrawings](https://github.com/hfl-cell/CAD_EMB-326_Xavante-AT-26-/blob/main/Views/Xavante_edrawer.EASM)**
 
 * **`3D.pdf`**: Files for three-dimensional visualizations.
-  * ⚠️ These do not open within Git; therefore, the file must be opened using a **PDF reader**.
+  * ⚠️ These do not open within Git; therefore, the file must be opened using the **Adobe Acrobat**.
     * 📁 **[Download for external viewing](https://github.com/hfl-cell/CAD_EMB-326_Xavante-AT-26-/blob/main/Views/Xavante_3D.pdf)**
     * 📁 **[Download for internal viewing](https://github.com/hfl-cell/CAD_EMB-326_Xavante-AT-26-/blob/main/Views/Xavante_3D_internal_structure.PDF)**
 
