@@ -6,6 +6,17 @@ Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, 
 
 ## ⚙️ **Specifications:**
   * **Cad Software:** SolidWorks 2023
+  * **Units:** millimeters [mm]
+  * **Components:**
+     * fuselage
+     * jet engine
+     * empennage
+     * wings
+     * canopy
+     * movable surfaces
+
+## ⚠️ **Observations:**
+  * This is an illustrative, simplified, and educational CAD model, useful for additive manufacturing and basic CFD (computational fluid dynamics) and FEA (finite element analysis) simulations. It is not designed for manufacturing purposes or industrial applications.
 
 ## 📁 **Files & Structure*:*
 
@@ -13,3 +24,5 @@ Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, 
   * ⚠️ The files are in `.SLDASM` format and must be opened using **SolidWorks**.
   * 👉 **[Download the file via Releases](https://github.com/hfl-cell/CAD_EMB-326_Xavante-AT-26-/releases/tag/SolidWorks)**
 
+* **📐 `model.step`**: Universal 3D CAD file in `.STEP AP214` format. It can be opened in any CAD software (without the feature/design tree) and is ideal for additive manufacturing (3D printing).
+  * 👉 **[Download the file via Releases](https://github.com/hfl-cell/CAD_EMB-326_Xavante-AT-26-/releases/tag/CAD_model)**
